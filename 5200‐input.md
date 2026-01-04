@@ -23,8 +23,6 @@ Selection of four controller ports via CONSOL is sadly not emulated: a host key 
 
 I am not against modifying mappings for the 5200 buttons, but please remember to document them in DOC/USAGE. Maybe in the future we develop full user-configurable remapping of inputs - that would be the best solution.
 
-I also wonder why at least (default) F5 isn't mapped to 5200's reset and maybe F2/F3/F6 (OPTION/SELECT/HELP) could be mapped to HASH/ASTERISK/PAUSE ? No idea whether it makes sense.
-
 Each controller's Reset button is a software button, that is typically programmed to return a game to the title screen. Pressing F5 emulates a hardware power cycle, so it makes sense that a controller's Reset button is not mapped there.
 
 F2/F3/F6 are not used in 5200 emulation and are free to use.
