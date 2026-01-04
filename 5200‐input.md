@@ -16,7 +16,7 @@ In Atari800, the controller'e keys are mapped as follows:
 * Pause -> P
 * Reset -> R
 * 0-9 -> 0-9
-* * -> *
+* \* -> \*
 * \# -> both \# (ie. Shift+3) and =
 
 Selection of four controller ports via CONSOL is sadly not emulated: a host key is sent to the emulated system, regardless of the current value of CONSOL, as if that button was simultaneously pressed on all four 5200 controllers.
