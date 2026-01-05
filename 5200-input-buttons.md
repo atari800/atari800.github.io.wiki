@@ -21,8 +21,6 @@ In Atari800, the controller'e keys are mapped as follows:
 
 Selection of four controller ports via CONSOL is sadly not emulated: a host key is sent to the emulated system, regardless of the current value of CONSOL, as if that button was simultaneously pressed on all four 5200 controllers.
 
-I am not against modifying mappings for the 5200 buttons, but please remember to document them in DOC/USAGE. Maybe in the future we develop full user-configurable remapping of inputs - that would be the best solution.
-
 Each controller's Reset button is a software button, that is typically programmed to return a game to the title screen. Pressing F5 emulates a hardware power cycle, so it makes sense that a controller's Reset button is not mapped there.
 
 F2/F3/F6 are not used in 5200 emulation and are free to use.
